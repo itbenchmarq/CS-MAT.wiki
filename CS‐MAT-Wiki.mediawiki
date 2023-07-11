@@ -3,6 +3,8 @@
 '''CS-MAT''' is a utility designed to simplify the management and administration of maintenance tokens within the CrowdStrike Falcon platform. 
 Maintenance tokens are crucial for maintaining continuous protection and security of your organization's systems.
 
+Purchase at [https://itbenchmarq.com/csmat]
+
 == Step 1: Pre-Requisites ==
 Before diving into the functionalities of the product, it is important to set it up correctly.  CS-MAT requires the following:
 * PowerShell v5 or greater
