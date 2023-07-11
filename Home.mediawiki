@@ -1,0 +1,28 @@
+'''Welcome to the CS-MAT wiki!'''
+
+'''CS-MAT''' is a utility designed to simplify the management and administration of maintenance tokens within the CrowdStrike Falcon platform. 
+Maintenance tokens are crucial for maintaining continuous protection and security of your organization's systems.
+
+== Step 1: Pre-Requisites ==
+Before diving into the functionalities of the product, it is important to set it up correctly.  CS-MAT requires the following:
+* PowerShell v5 or greater
+* Connectivity to Internet (specifically NuGet with PowershellGallery)
+* API Client from your CrowdStrike instance with the following permissions:
+** Sensor Update Policies with Write Access
+
+== Step 2: Basic Operations ==
+To begin you'll follow the following steps.
+# The Administrator enters their CrowdStrike API Client ID and Secret.
+# Click Load/Save to have the machine save these credentials locally
+## Note: Credentials are stored secure string encryption to the directory where the executable was ran.
+## Running CS-MAT from scratch after the first Load/Save should import the CliendID and Secret.
+# Enter a machine name (''case sensitive'').
+# Click Process.
+# Your maintenance token should be displayed.
+
+''Note: The tool does not query for a bulk maintenance token (maybe in v2.0)''
+
+== Questions & Concerns ==
+If you encounter any issues while using the product, reach out to customer support via [mailto:contact@itbenchmarq.com CS-MAT Support]. They will assist you in resolving any concerns and ensuring a smooth experience with the product.
+
+Feel free to also reach out to provide any suggested improvements.
